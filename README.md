@@ -189,4 +189,4 @@ https://novri3h.github.io/absensi/
 [![My Blogs](https://img.shields.io/badge/Blogger-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://bit.ly/M-UMKM) [![Tik Tok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@_.n.a.d_) [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/semut.nunggings/) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nadhif.studio/) [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://www.twitter.com/@ThE_dUduLs/)
 
 
-**Catatan:** Dokumentasi ini dibuat berdasarkan tampilan antarmuka aplikasi E-Absensi yang tersedia. Detail implementasi teknis seperti bahasa pemrograman, database, sistem autentikasi, validasi radius lokasi, dan mekanisme penyimpanan foto perlu disesuaikan dengan kode sumber aplikasi.
+**Catatan:** Dokumentasi ini dibuat berdasarkan tampilan antarmuka aplikasi E-Absensi yang tersedia.
