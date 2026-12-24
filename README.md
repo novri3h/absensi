@@ -1,5 +1,6 @@
 # Absensi
 <img width="683" height="382" alt="Screenshot 2026-12-24 193920" src="https://github.com/user-attachments/assets/30e99f6b-993e-496b-b868-9bfb410969e6" />
+
 # E-Absensi – Digital Attendance
 
 **E-Absensi (Digital Attendance)** merupakan aplikasi absensi digital berbasis web yang dirancang untuk mempermudah proses pencatatan kehadiran pegawai secara online. Aplikasi ini dilengkapi dengan fitur pengambilan foto melalui kamera perangkat dan deteksi lokasi GPS secara real-time sebagai informasi pendukung validasi kehadiran.
